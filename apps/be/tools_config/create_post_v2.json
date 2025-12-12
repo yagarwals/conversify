@@ -1,0 +1,22 @@
+{
+  "name": "create_post_v2",
+  "description": "Create a new post v2",
+  "method": "POST",
+  "url_template": "https://jsonplaceholder.typicode.com/posts",
+  "path_params": [],
+  "query_params": [],
+  "body_schema": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "body": {
+      "type": "string",
+      "required": true
+    },
+    "userId": {
+      "type": "integer",
+      "required": true
+    }
+  }
+}
